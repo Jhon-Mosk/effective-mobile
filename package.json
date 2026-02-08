@@ -1,0 +1,47 @@
+{
+  "name": "effective-mobile-test-task",
+  "description": "effective mobile test task",
+  "version": "0.0.0",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --env-file=.env dist/server.js",
+    "test": "node --test test/app/**/*.test.js",
+    "dev": "node --import=tsx --env-file=.env --watch src/server.ts",
+    "lint": "eslint .",
+    "fix": "eslint . --fix",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "pg:start": "docker compose up -d",
+    "pg:stop": "docker compose down"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "drizzle-orm": "^0.44.7",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.18.0",
+    "zod": "^4.3.6"
+  },
+  "engines": {
+    "node": "^22.16.0",
+    "npm": ">=10.9.2"
+  },
+  "author": "Evgeniy Politiko <Jhon-mosk@yandex.ru> (https://jhon-mosk.ru/)",
+  "license": "MIT",
+  "devDependencies": {
+    "@tsconfig/node22": "^22.0.5",
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.10.1",
+    "@types/pg": "^8.15.6",
+    "drizzle-kit": "^0.31.8",
+    "neostandard": "^0.12.2",
+    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [],
+  "type": "module"
+}
